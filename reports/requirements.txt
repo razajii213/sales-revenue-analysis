@@ -1,0 +1,5 @@
+1. Technology category contributes the highest profit.
+2. Furniture sub-categories like Tables and Bookcases are loss-making.
+3. Excessive discounts reduce overall profitability.
+4. Sales show strong seasonality during Q4.
+5. West region outperforms others in profit margin.
